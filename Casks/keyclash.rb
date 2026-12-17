@@ -1,6 +1,6 @@
 cask "keyclash" do
-  version "0.1.7"
-  sha256 "88c57e8bc671bb7d033df7cb9392728623c51100a8f700ff1cab0bb993812548"
+  version "0.1.8"
+  sha256 "fe0c6c7bc9fb98f03a719c8dbed7a709efc4bae648ec22ea8c58e590424ca3e2"
 
   url "https://github.com/hitpoint-hi/keyclash/releases/download/v#{version}/Keyclash-#{version}.zip"
   name "Keyclash"
